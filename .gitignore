@@ -1,0 +1,44 @@
+# Project-specific ignores
+.claude/
+data/
+gpu_log_analysis/
+models/
+realworldqa/
+
+# Logs and CSV outputs
+*log.txt
+*.log
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+develop-eggs/
+.installed.cfg
+pip-wheel-metadata/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+ENV/
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Third-party (large external builds)
+third_party/
